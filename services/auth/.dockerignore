@@ -1,0 +1,32 @@
+# 1. Version Control (Huge source of bloat)
+.git
+.gitignore
+
+# 2. Local Binaries & Build Artifacts
+# Don't copy your local Windows/Mac binary into a Linux container!
+bin/
+*.exe
+*.out
+main
+app
+
+# 3. Development Tools & IDEs
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# 4. Secrets & Configuration
+# Never bake these into your image
+.env
+*.pem
+credentials.json
+
+# 5. Docker files (Optional but cleaner)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# 6. Documentation
+README.md
+docs/
